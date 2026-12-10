@@ -1,15 +1,41 @@
 # EL BACHIR ZRIGUINAT
 
-![Developer Banner](https://capsule-render.vercel.app/api?type=rect&color=0:080D19,50:101D35,100:25205A&height=200&section=header&text=EL%20BACHIR&fontSize=60&fontColor=FFFFFF&fontAlignY=42&desc=FULL%20STACK%20DEVELOPER%20%2F%2F%20AI%20AUTOMATION&descSize=14&descAlignY=70&animation=fadeIn)
+![Header](https://capsule-render.vercel.app/api?type=rect&color=0:080D19,45:101D35,100:312E81&height=220&section=header&text=EL%20BACHIR&fontSize=65&fontColor=FFFFFF&fontAlignY=40&desc=FULL%20STACK%20DEVELOPER%20%20%7C%20%20AI%20AUTOMATION&descSize=15&descAlignY=68&animation=fadeIn)
 
-[![GitHub](https://img.shields.io/badge/GitHub-ELBachir--dev-111827?style=flat-square&logo=github)](https://github.com/ELBachir-dev)
-[![Profile Views](https://komarev.com/ghpvc/?username=ELBachir-dev&color=6366F1&style=flat-square&label=PROFILE+VIEWS)](https://github.com/ELBachir-dev)
+<div align="center">
 
-> **Building digital solutions. Connecting software, business and automation.**
+**SOFTWARE ENGINEERING · BUSINESS TECHNOLOGY · DIGITAL AUTOMATION**
+
+[![GitHub](https://img.shields.io/badge/GITHUB-ELBACHIR--DEV-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ELBachir-dev)
+[![Profile Views](https://komarev.com/ghpvc/?username=ELBachir-dev&style=for-the-badge&color=6366F1&label=PROFILE+VIEWS)](https://github.com/ELBachir-dev)
+
+*Building digital solutions. Connecting software, business and automation.*
+
+</div>
 
 ---
 
-## 01 — ABOUT ME
+<div align="center">
+
+### ◈ DEVELOPMENT & TECHNOLOGY ◈
+
+| `FULL STACK` | `AI AUTOMATION` | `BUSINESS SYSTEMS` |
+|:---:|:---:|:---:|
+| Web Applications | Intelligent Workflows | CRM & ERP |
+| Backend & Frontend | n8n Integrations | Digital Business |
+| APIs & Databases | Process Automation | E-commerce |
+
+</div>
+
+---
+
+# 01. ABOUT ME
+
+<table>
+<tr>
+<td width="65%" valign="top">
+
+### Full Stack Developer
 
 I'm a **Full Stack Developer** passionate about software engineering, modern web applications and business technology.
 
@@ -17,124 +43,196 @@ I focus on developing functional digital solutions, combining frontend and backe
 
 My goal is to build applications that solve real problems, improve business processes and deliver efficient user experiences.
 
-**Core interests**
+</td>
+<td width="35%" valign="center">
 
-- Full Stack Web Development
-- Backend Engineering & REST APIs
-- Frontend Architecture & Responsive Design
-- Database Design & Management
-- CRM & ERP Systems
-- AI Workflow Automation
-- E-commerce & Digital Transformation
+![Developer](https://img.shields.io/badge/ROLE-FULL_STACK-6366F1?style=for-the-badge)
+![Focus](https://img.shields.io/badge/FOCUS-SOFTWARE-2563EB?style=for-the-badge)
+![Interests](https://img.shields.io/badge/INTEREST-AUTOMATION-7C3AED?style=for-the-badge)
+
+**CORE INTERESTS**
+
+- Web Development
+- Software Engineering
+- REST APIs
+- Database Design
+- CRM & ERP
+- AI Automation
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 02 — TECHNOLOGY ECOSYSTEM
+# 02. TECHNOLOGY ECOSYSTEM
 
 ### FRONTEND ENGINEERING
 
-![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css3&logoColor=1572B6)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3178C6)
-![Angular](https://img.shields.io/badge/Angular-0D1117?style=flat-square&logo=angular&logoColor=DD0031)
-![Ionic](https://img.shields.io/badge/Ionic-0D1117?style=flat-square&logo=ionic&logoColor=3880FF)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-0D1117?style=flat-square&logo=bootstrap&logoColor=7952B3)
+| Technology | Stack |
+|:---|:---|
+| Languages | ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+| Frameworks | ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=flat-square&logo=ionic&logoColor=white) |
+| UI | ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white) |
 
 ### BACKEND ENGINEERING
 
-![PHP](https://img.shields.io/badge/PHP-0D1117?style=flat-square&logo=php&logoColor=777BB4)
-![Laravel](https://img.shields.io/badge/Laravel-0D1117?style=flat-square&logo=laravel&logoColor=FF2D20)
-![CodeIgniter](https://img.shields.io/badge/CodeIgniter-0D1117?style=flat-square&logo=codeigniter&logoColor=EF4223)
-![Java](https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=openjdk&logoColor=ED8B00)
+| Technology | Stack |
+|:---|:---|
+| Languages | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
+| Frameworks | ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=flat-square&logo=codeigniter&logoColor=white) |
+| Architecture | ![REST API](https://img.shields.io/badge/REST_APIs-2563EB?style=flat-square) |
 
 ### DATABASE & DATA MANAGEMENT
 
-![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=flat-square&logo=mysql&logoColor=4479A1)
-![SQL](https://img.shields.io/badge/SQL-0D1117?style=flat-square&logo=databricks&logoColor=4479A1)
+<div align="center">
+
+![MySQL](https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-334155?style=for-the-badge&logo=databricks&logoColor=white)
+
+</div>
 
 ### AUTOMATION & BUSINESS TECHNOLOGY
 
-![n8n](https://img.shields.io/badge/n8n-0D1117?style=flat-square&logo=n8n&logoColor=EA4B71)
-![Dolibarr](https://img.shields.io/badge/Dolibarr-0D1117?style=flat-square)
-![SuiteCRM](https://img.shields.io/badge/SuiteCRM-0D1117?style=flat-square)
-![Shopify](https://img.shields.io/badge/Shopify-0D1117?style=flat-square&logo=shopify&logoColor=7AB55C)
+| Area | Technologies |
+|:---|:---|
+| Workflow Automation | ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) |
+| CRM Systems | ![Dolibarr](https://img.shields.io/badge/Dolibarr-2563EB?style=flat-square) ![SuiteCRM](https://img.shields.io/badge/SuiteCRM-0284C7?style=flat-square) |
+| E-commerce | ![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white) |
+| Digital Marketing | ![Google Ads](https://img.shields.io/badge/Google_Ads-4285F4?style=flat-square&logo=googleads&logoColor=white) ![Meta](https://img.shields.io/badge/Meta_Ads-0866FF?style=flat-square&logo=meta&logoColor=white) ![TikTok](https://img.shields.io/badge/TikTok-111111?style=flat-square&logo=tiktok&logoColor=white) |
 
 ### TOOLS & INFRASTRUCTURE
 
-![Git](https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=FFFFFF)
-![VS Code](https://img.shields.io/badge/VS_Code-0D1117?style=flat-square&logo=visualstudiocode&logoColor=007ACC)
-![Docker](https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=2496ED)
-![Postman](https://img.shields.io/badge/Postman-0D1117?style=flat-square&logo=postman&logoColor=FF6C37)
-![FileZilla](https://img.shields.io/badge/FileZilla-0D1117?style=flat-square&logo=filezilla&logoColor=BF0000)
+<div align="center">
+
+![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Docker](https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![FileZilla](https://img.shields.io/badge/FILEZILLA-BF0000?style=for-the-badge&logo=filezilla&logoColor=white)
+
+</div>
 
 ---
 
-## 03 — SELECTED PROJECTS
+# 03. SELECTED PROJECTS
 
-### 01. TRACK_TIME
+<div align="center">
 
-**Employee Time Tracking & Workforce Management**
+### SOFTWARE DEVELOPMENT PORTFOLIO
 
-A web application designed to manage employee attendance, working hours and workforce administration.
+*Real-world applications, business management and frontend engineering.*
 
-**Key features**
-- Employee attendance management.
-- Working hours tracking.
-- Workforce administration.
-- Dashboard and activity statistics.
+</div>
 
-`Laravel` `PHP` `MySQL` `Bootstrap`
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 02. SPA CRM
+### 01 / TRACK_TIME
 
-**Customer Relationship Management & Appointment Booking**
+![Laravel](https://img.shields.io/badge/LARAVEL-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![MySQL](https://img.shields.io/badge/MYSQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-A CRM platform designed to digitalize spa operations and improve customer relationship management.
+**EMPLOYEE MANAGEMENT SYSTEM**
 
-**Key features**
-- Online appointment booking.
-- Customer administration.
-- Service management.
-- Appointment validation.
-- Payment management and loyalty points.
+A web application focused on employee attendance, working hours and workforce administration.
 
-`PHP` `MySQL` `JavaScript` `Bootstrap`
+**FEATURES**
 
-### 03. ANGULAR APPLICATIONS
+- Employee attendance management
+- Working hours tracking
+- Workforce administration
+- Dashboard and statistics
 
-**Frontend Engineering & Interactive Web Applications**
+</td>
+<td width="50%" valign="top">
 
-Projects focused on Angular architecture, reusable components, routing, services and dynamic interfaces.
+### 02 / SPA CRM
 
-`Angular` `TypeScript` `JavaScript` `HTML5` `CSS3`
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MYSQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**CUSTOMER MANAGEMENT SYSTEM**
+
+A CRM platform designed to digitalize spa operations and customer relationships.
+
+**FEATURES**
+
+- Online appointment booking
+- Customer administration
+- Service management
+- Payment management
+- Loyalty points
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
+
+### 03 / ANGULAR APPLICATIONS
+
+![Angular](https://img.shields.io/badge/ANGULAR-DD0031?style=flat-square&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TYPESCRIPT-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+**FRONTEND ENGINEERING & INTERACTIVE WEB APPLICATIONS**
+
+Exploring Angular architecture, reusable components, routing, services and dynamic interfaces.
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 04 — BUSINESS & DIGITAL AUTOMATION
+# 04. BUSINESS & DIGITAL AUTOMATION
 
-Beyond software development, I explore how technology can improve business operations.
+<table>
+<tr>
+<td width="33%" valign="top">
 
-**AI & Workflow Automation**
-- n8n workflow automation.
-- AI-powered business processes.
-- Application and service integrations.
+### AI AUTOMATION
 
-**CRM & ERP Solutions**
-- Dolibarr business management.
-- SuiteCRM customer relationship management.
-- Business process digitalization.
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 
-**E-commerce & Digital Marketing**
-- Shopify online store management.
-- Google Ads.
-- Meta Ads & TikTok Ads.
-- Facebook Ads Library research.
+- Workflow automation
+- AI-powered processes
+- Service integrations
+- Business automation
+
+</td>
+<td width="33%" valign="top">
+
+### CRM & ERP
+
+![CRM](https://img.shields.io/badge/CRM_SYSTEMS-2563EB?style=flat-square)
+
+- Dolibarr
+- SuiteCRM
+- Customer management
+- Business processes
+
+</td>
+<td width="33%" valign="top">
+
+### DIGITAL BUSINESS
+
+![Shopify](https://img.shields.io/badge/SHOPIFY-7AB55C?style=flat-square&logo=shopify&logoColor=white)
+
+- Shopify management
+- Google Ads
+- Meta Ads
+- TikTok Ads
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 05 — GITHUB ANALYTICS
+# 05. GITHUB ANALYTICS
+
+<div align="center">
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ELBachir-dev&show_icons=true&hide_border=true&bg_color=080D19&title_color=60A5FA&text_color=C9D1D9&icon_color=818CF8&rank_icon=github)
 
@@ -142,36 +240,50 @@ Beyond software development, I explore how technology can improve business opera
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=ELBachir-dev&theme=tokyonight&hide_border=true&background=080D19&ring=818CF8&fire=60A5FA&currStreakLabel=60A5FA)
 
----
-
-## 06 — CURRENT FOCUS
-
-- Advanced Laravel development and application architecture.
-- Angular frontend development.
-- REST API design and integration.
-- Docker and application deployment.
-- AI workflow automation with n8n.
-- Scalable Full Stack applications.
+</div>
 
 ---
 
-## 07 — LANGUAGES
+# 06. CURRENT FOCUS
 
-| Language | |
+| Area | Learning & Development |
 |:---|:---|
-| Arabic | Multilingual communication |
-| Spanish | Multilingual communication |
-| Catalan | Multilingual communication |
-| English | Multilingual communication |
+| Backend | Advanced Laravel & application architecture |
+| Frontend | Angular & modern application development |
+| APIs | REST API integration and authentication |
+| Infrastructure | Docker & application deployment |
+| Automation | AI workflows with n8n |
+| Engineering | Scalable Full Stack applications |
 
 ---
 
-## 08 — CONNECT
+# 07. LANGUAGES
 
-[![GitHub](https://img.shields.io/badge/Explore%20my%20repositories-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ELBachir-dev)
+<div align="center">
 
-**BUILD. AUTOMATE. INNOVATE.**
+| LANGUAGE | LANGUAGE |
+|:---:|:---:|
+| العربية · Arabic | Español · Spanish |
+| Català · Catalan | English |
+
+</div>
+
+---
+
+# 08. CONNECT
+
+<div align="center">
+
+### LET'S BUILD SOMETHING GREAT.
+
+**Interested in software development, business technology and automation.**
+
+[![GitHub](https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ELBachir-dev)
+
+### `BUILD` · `AUTOMATE` · `INNOVATE`
 
 *Always learning. Always building.*
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:25205A,100:080D19&height=100&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:101D35,100:080D19&height=130&section=footer)
+
+</div>
